@@ -525,7 +525,7 @@ html[data-theme="lawn"] .site-header { background: rgba(247,246,241,0.88); }
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
   gap: 36px;
   margin-bottom: 36px;
 }
